@@ -12,9 +12,7 @@ seeing at a glance how long I worked today and how many Pomodoros I finished.
 ●●●● ○○○○ ☕ 14:05   break running: countdown with a cup
 ```
 
-<!-- Screenshot: add docs/screenshot.png and uncomment
-![Timetracker in the menu bar](docs/screenshot.png)
--->
+<img src="docs/screenshot.png" alt="Timetracker menu bar label and popover while tracking" width="320">
 
 ## Features
 
